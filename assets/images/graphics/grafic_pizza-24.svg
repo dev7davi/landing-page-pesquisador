@@ -1,0 +1,75 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg id="objects" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 222.73 258.4">
+  <defs>
+    <style>
+      .cls-1 {
+        fill: #f39465;
+      }
+
+      .cls-2 {
+        opacity: .47;
+        stroke: #dddee3;
+      }
+
+      .cls-2, .cls-3 {
+        fill: none;
+        stroke-miterlimit: 10;
+      }
+
+      .cls-4 {
+        font-family: Poppins-Regular, Poppins;
+        font-size: 10.94px;
+      }
+
+      .cls-5 {
+        fill: #dddee3;
+      }
+
+      .cls-6 {
+        fill: #fcfcfc;
+        filter: url(#drop-shadow-27);
+      }
+
+      .cls-7 {
+        fill: #5d78ff;
+      }
+
+      .cls-8 {
+        fill: #666;
+      }
+
+      .cls-3 {
+        stroke: #5d78ff;
+      }
+
+      .cls-9 {
+        fill: #1ab394;
+      }
+
+      .cls-10 {
+        fill: #f86c6b;
+      }
+    </style>
+    <filter id="drop-shadow-27" x="0" y="0" width="222.73" height="258.4" filterUnits="userSpaceOnUse">
+      <feOffset dx="0" dy="0"/>
+      <feGaussianBlur result="blur" stdDeviation="6"/>
+      <feFlood flood-color="#000" flood-opacity=".21"/>
+      <feComposite in2="blur" operator="in"/>
+      <feComposite in="SourceGraphic"/>
+    </filter>
+  </defs>
+  <rect class="cls-6" x="0" y="0" width="222.73" height="258.4" rx="10.62" ry="10.62"/>
+  <text class="cls-4" transform="translate(55.5 22.89)"><tspan x="0" y="0">Situação das Propostas</tspan></text>
+  <line class="cls-2" x1="221.67" y1="40.24" y2="40.24"/>
+  <path class="cls-3" d="M22.93,21.62c.17,3.77,2.84,6.88,6.4,7.7l1.87-8.07-8.27.37Z"/>
+  <path class="cls-7" d="M33.02,11.4c-4.58,0-8.29,3.71-8.29,8.29,0,.13.01.25.02.37l8.27-.37-1.87,8.07c.6.14,1.22.22,1.87.22,4.58,0,8.29-3.71,8.29-8.29s-3.71-8.29-8.29-8.29Z"/>
+  <g>
+    <rect class="cls-8" x="191.59" y="49.39" width="12.2" height="2.33" rx="1.17" ry="1.17"/>
+    <rect class="cls-8" x="191.59" y="53.34" width="12.2" height="2.33" rx="1.17" ry="1.17"/>
+    <rect class="cls-8" x="191.59" y="57.29" width="12.2" height="2.33" rx="1.17" ry="1.17"/>
+  </g>
+  <path class="cls-10" d="M192.22,132.79c-8.34-36.97-41.36-64.59-80.86-64.59-4.18,0-8.28.32-12.29.91l12.29,82,80.86-18.32Z"/>
+  <path class="cls-9" d="M99.08,69.11c-21.93,3.26-41.05,15.1-53.85,32-10.53,13.9-16.78,31.22-16.78,50,0,16.99,5.12,32.78,13.89,45.93,5.69,8.54,12.94,15.95,21.32,21.86l47.71-67.79-12.29-82Z"/>
+  <path class="cls-5" d="M63.65,218.91c13.5,9.52,29.94,15.12,47.71,15.12,2.13,0,4.24-.11,6.33-.26l-6.33-82.65-47.71,67.79Z"/>
+  <path class="cls-1" d="M194.28,151.11c0-6.3-.73-12.42-2.06-18.32l-80.86,18.32,6.33,82.65c42.83-3.24,76.59-38.99,76.59-82.65Z"/>
+</svg>

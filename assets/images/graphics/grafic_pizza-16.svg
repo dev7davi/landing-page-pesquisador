@@ -1,0 +1,75 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg id="objects" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 125.74 145.87">
+  <defs>
+    <style>
+      .cls-1 {
+        fill: #fcfcfc;
+        filter: url(#drop-shadow-37);
+      }
+
+      .cls-2 {
+        font-family: Poppins-Regular, Poppins;
+        font-size: 8px;
+      }
+
+      .cls-3 {
+        fill: #f39465;
+      }
+
+      .cls-4 {
+        opacity: .47;
+        stroke: #dddee3;
+      }
+
+      .cls-4, .cls-5 {
+        fill: none;
+        stroke-miterlimit: 10;
+      }
+
+      .cls-6 {
+        fill: #dddee3;
+      }
+
+      .cls-7 {
+        fill: #5d78ff;
+      }
+
+      .cls-8 {
+        fill: #666;
+      }
+
+      .cls-5 {
+        stroke: #5d78ff;
+      }
+
+      .cls-9 {
+        fill: #1ab394;
+      }
+
+      .cls-10 {
+        fill: #f86c6b;
+      }
+    </style>
+    <filter id="drop-shadow-37" x="0" y="0" width="125.74" height="145.87" filterUnits="userSpaceOnUse">
+      <feOffset dx="0" dy="0"/>
+      <feGaussianBlur result="blur" stdDeviation="6"/>
+      <feFlood flood-color="#000" flood-opacity=".2"/>
+      <feComposite in2="blur" operator="in"/>
+      <feComposite in="SourceGraphic"/>
+    </filter>
+  </defs>
+  <rect class="cls-1" y="0" width="125.74" height="145.87" rx="5.99" ry="5.99"/>
+  <text class="cls-2" transform="translate(24.33 12.92)"><tspan x="0" y="0">Situação das Propostas</tspan></text>
+  <line class="cls-4" x1="125.14" y1="22.72" y2="22.72"/>
+  <path class="cls-5" d="M5.95,12.21c.09,2.13,1.6,3.88,3.61,4.35l1.05-4.55-4.67.21Z"/>
+  <path class="cls-7" d="M11.64,6.44c-2.58,0-4.68,2.09-4.68,4.68,0,.07,0,.14.01.21l4.67-.21-1.05,4.55c.34.08.69.12,1.05.12,2.58,0,4.68-2.09,4.68-4.68s-2.09-4.68-4.68-4.68Z"/>
+  <g>
+    <rect class="cls-8" x="108.16" y="27.88" width="6.89" height="1.32" rx=".66" ry=".66"/>
+    <rect class="cls-8" x="108.16" y="30.11" width="6.89" height="1.32" rx=".66" ry=".66"/>
+    <rect class="cls-8" x="108.16" y="32.34" width="6.89" height="1.32" rx=".66" ry=".66"/>
+  </g>
+  <path class="cls-10" d="M108.52,74.97c-4.71-20.87-23.35-36.47-45.65-36.47-2.36,0-4.67.18-6.94.52l6.94,46.29,45.65-10.34Z"/>
+  <path class="cls-9" d="M55.93,39.02c-12.38,1.84-23.17,8.53-30.4,18.07-5.94,7.85-9.47,17.62-9.47,28.23,0,9.59,2.89,18.51,7.84,25.93,3.21,4.82,7.3,9,12.03,12.34l26.93-38.27-6.94-46.29Z"/>
+  <path class="cls-6" d="M35.93,123.58c7.62,5.37,16.9,8.54,26.93,8.54,1.2,0,2.39-.06,3.57-.15l-3.57-46.66-26.93,38.27Z"/>
+  <path class="cls-3" d="M109.68,85.31c0-3.56-.41-7.01-1.16-10.34l-45.65,10.34,3.57,46.66c24.18-1.83,43.24-22.01,43.24-46.66Z"/>
+</svg>
