@@ -1,72 +1,29 @@
-# Ecorban Landing Page
+# Landing Page — Pesquisador.info
 
-Landing page para a empresa Ecorban, que oferece um sistema de gestão (CRM) para correspondentes bancários.
+Landing page profissional desenvolvida para o Pesquisador, plataforma corporativa
+de higienização, enriquecimento e saneamento automatizado de bases de dados.
 
-## Estrutura do Projeto
+**Acesso:** [pesquisador.info](https://pesquisador.info)
 
-A estrutura de pastas foi organizada da seguinte forma:
+## Sobre o projeto
+
+Desenvolvido para apresentar a solução a empresas de médio e grande porte,
+escritórios de advocacia, contabilidades e operações de crédito/finanças.
+O layout foi pensado para conversão e clareza da proposta de valor.
+
+## Tecnologias
+
+- HTML5 semântico
+- CSS3 (variáveis, flexbox, responsividade)
+- JavaScript vanilla
+
+## Estrutura
 
 ```
-lp_ecorban/
+landing-page/
+├── index.html
 ├── assets/
-│   ├── css/
-│   │   └── style.css
-│   ├── js/
-│   │   └── main.js
-│   ├── images/
-│   │   ├── backgrounds/  # Imagens de fundo
-│   │   ├── graphics/     # Gráficos, tablets, formulários
-│   │   ├── icons/        # Ícones de funcionalidades
-│   │   ├── logo/         # Logos da empresa
-│   │   └── ui/           # Elementos de interface
-│   └── videos/           # Vídeos de depoimentos
-└── index.html            # Arquivo principal
+│   ├── css/style.css
+│   ├── js/main.js
+│   └── images/
 ```
-
-## Tecnologias Utilizadas
-
-- HTML5
-- CSS3
-- JavaScript Vanilla
-
-## Funcionalidades
-
-1. **Header/Topo:**
-   - Logo da Ecorban
-   - Chamada principal e CTA
-   - Contador de usuários
-
-2. **Formulário:**
-   - Passos explicativos
-   - Formulário de contato com WhatsApp
-
-3. **Demonstração Visual:**
-   - Tablets e computadores mostrando o sistema
-   - Visualizações de indicadores
-
-4. **Recursos:**
-   - Lista de funcionalidades principais do sistema com ícones
-   - Recursos como importação de propostas, relatórios, etc.
-
-5. **Depoimentos:**
-   - Vídeos de 5 clientes falando sobre o sistema
-   - Cada vídeo disponível em múltiplos formatos
-
-6. **Contato:**
-   - Links para Instagram, WhatsApp e Email
-   - Botão fixo de WhatsApp
-
-## Responsividade
-
-O site é responsivo e se adapta a diferentes tamanhos de tela:
-- Mobile: até 700px
-- Tablet: 700px a 950px
-- Desktop: acima de 950px
-- Telas grandes: acima de 1300px
-
-## Cores Principais
-
-- Azul: #024fc7
-- Verde: #06ad04
-- Branco: #ffffff
-- Cinza: #e6e6e6 

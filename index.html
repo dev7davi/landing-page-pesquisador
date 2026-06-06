@@ -3,14 +3,33 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Ecorban</title>
+    <title>Pesquisador</title>
 
-    <link rel="stylesheet" href="assets/css/style.css?v=1.21">
+    <link rel="stylesheet" href="assets/css/style.css?v=1.32">
+
+    <!-- Meta Pixel Code -->
+    <script>
+        !function(f,b,e,v,n,t,s)
+        {if(f.fbq)return;n=f.fbq=function(){n.callMethod?
+        n.callMethod.apply(n,arguments):n.queue.push(arguments)};
+        if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';
+        n.queue=[];t=b.createElement(e);t.async=!0;
+        t.src=v;s=b.getElementsByTagName(e)[0];
+        s.parentNode.insertBefore(t,s)}(window, document,'script',
+        'https://connect.facebook.net/en_US/fbevents.js');
+        fbq('init', '479439965151934');
+        fbq('track', 'PageView');
+        </script>
+        <noscript><img height="1" width="1" style="display:none"
+        src="https://www.facebook.com/tr?id=479439965151934&ev=PageView&noscript=1"
+        /></noscript>
+        <!-- End Meta Pixel Code -->
+
     <script src="assets/js/main.js" defer></script>
 
-    <meta name="theme-color" content="#024fc7">
+    <meta name="theme-color" content="#020e1c">
 
-    <link rel="website icon" type="png" href="assets/images/logo/wedsite_icon.svg">
+    <link rel="website icon" type="svg" href="assets/images/logo/wedsite_icon.svg">
 
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -22,43 +41,58 @@
 
 <!-- ------- gradient 1 - start ----- --> 
 
-<section class="gradient_linear">
+<section class="section_back">
 
+    
 <!-- ------- img header - start ----- --> 
 
-    <img src="assets/images/backgrounds/fundo_escrit3.png" alt="">
+    <img src="assets/images/backgrounds/fundo_escript_1_preview.webp" 
+    data-src="assets/images/backgrounds/fundo_escript_1.webp" 
+    alt="Fundo Pesquisador" 
+    class="lazyload" 
+    width="1920" height="1080" >
+    
 
 <!-- ------- header - start ----- -->     
 
     <section class="content_principal">
 
-        <article class="chamada_button_corbans">
+        <article class="chamada_button_pesquisador">
 
             <div class="logo_ecorban1">
 
-                <img src="assets/images/logo/logo_inicio-11.png" alt="">
+                <img src="assets/images/logo/logo_p.png" alt="">
 
                 <span></span>
+
+                <div class="containerinput_button">
+                    <div class="pesquisafolder_container">
+                        <span class="fas fa-search"></span>
+                        <img src="./assets/images/icons/lupa_input.webp" alt="">
+                        <input type="text" id="inputField" placeholder="" disabled>
+                    </div>
+    <!-- ----- -->
+
+
+    <!-- folder 1 - botão buscar -->
+                    <button class="button_folder" disabled >Buscar</button>
+                </div>
+    <!-- ------ -->
 
             </div>
 
             <div class="content_chamada">
-                <h1>Ei Corban!</h1>
-                <p>Tenha um sistema de gestão que vai <b>revolucionar</b> a sua operação!</p>
+                <h1>Localize clientes!</h1>
+                <p>A solução mais rápida e eficiente para <b>busca</b> e <b>higienização</b> de dados.</p>
             </div>
 
             <div class="button1">
-                <a href="#formulario"><button>Quero mais informações</button></a>
+                <a href="#formulario"><button>Quero saber mais</button></a>
             </div>
 
             <div class="content_corbans">
 
                 <img class="empresas_1" src="assets/images/ui/all_empresas+-40.png" alt="">
-
-                <div class="maisde">
-                    <p class="p1">+ de 3.000 corbans</p>
-                    <p class="p2">já tomaram essa decisão</p>
-                </div>
 
             </div>
 
@@ -67,33 +101,17 @@
         <article class="content_img_chamada123">
 
             <div class="congelar_group">
-
-                <img class="e_1" src="assets/images/ui/img_e_cima22.svg" alt="">
-                <img class="e_2" src="assets/images/ui/img_e_baixo22.svg" alt="">
             
                 <div class="image-gradient">
-                <img class="persona_1" src="assets/images/ui/persona3.png" alt="">
-                </div>
 
-            <!-- balões -->
+                <img class="lupa_1 lazyload" src="assets/images/ui/lupa_back.png" 
+                data-src="assets/images/ui/lupa_back.png" alt="lupa pesquisador">
 
-            <div class="content_img_chamada3">
-                <span class="b_1" ></span>
-                <div class="balon1">
-                    <h3>+ 45</h3>
-                    <p>mil usuários</p>
-                </div>
-                <span class="b_2"></span>
-                <div class="balon2">
-                    <h3>+ 14</h3>
-                    <p>anos de experiência</p>
-                </div>
-                <span class="b_3"></span>
-                <div class="balon3">
-                    <h3>+ 10</h3>
-                    <p>bilhões de vendas cadastradas</p>
-                </div>
+                <img class="persona_1 lazyload" src="assets/images/ui/persona.png" 
+                data-src="assets/images/ui/persona.png" alt="persona pesquisador">
+
             </div>
+
 
         </div>
 
@@ -103,6 +121,11 @@
 
 <!-- ------- header - end ----- --> 
 
+</section>
+
+<!-- ------- gradient 1 - end ----- -->
+ 
+
 <!-- ------- form - start ----- --> 
 
     <section class="section_two" id="formulario">
@@ -110,7 +133,8 @@
         <article>
 
             <div class="divisao_h1_passo">
-                <h1><b>Atenção!</b> Sua gestão nunca mais será a mesma.</h1>
+                <h1><b>Atenção!</b> Suas vendas vão aumentar, e muito!</h1>
+            
 
                 <div class="passo_1">
 
@@ -120,7 +144,7 @@
 
                     <div class="text_passo1">
                         <h3>Preencha o formulário</h3>
-                        <p>Envie suas informações de contato. Todos os seus dados estarão seguros.</p>
+                        <p>Envie suas informações de contato.Todos os seus dados estarão seguros.</p>
                     </div>
 
                 </div>
@@ -141,166 +165,190 @@
 
 <!--------------------- formulario - start --------------------->
 
-            <div class="form">
+    <div class="form">
+        <form onsubmit="return validarFormulario()" action="https://api.whatsapp.com/send?phone=5517997055756&text=Oi%20Ecorban!%20Quero%20mais%20informações" method="get" target="_blank">
+            <fieldset class="fieldset_form">
 
-                <form action="https://api.whatsapp.com/send?phone=5517997055756&text=Oi%20Ecorban!%20Quero%20mais%20informações" method="get" target="_blank">
-                    
-                    <fieldset class="fieldset_form">
-                        
-                        <label for="name">Seu Nome e Sobrenome</label>
-                        <input type="text" name="name" required>
-                        
-                        <label for="name">Seu E-mail</label>
-                        <input type="email" name="email" required>
-                        
-                        <label for="name">Seu Telefone</label>
-                        <input type="text" name="cel" required>
-                        
-                        <label for="name">Nome Corban</label>
-                        <input type="text" name="namecorban" required>
-                        
-                        <label for="name">CNPJ Corban</label>
-                        <input type="text" name="cnpj"  required>
-                        
-                        <button type="submit" value="enviar" >Receber mais informações</button>
-                        
-                    </fieldset>
-                    
-                </form>
+                <label for="name"></label>
+                <input type="text" name="name" placeholder="Seu Nome e Sobrenome" required>
 
-                <img src="assets/images/graphics/form_mobile-13.png" alt="">
-                
-            </div>
+                <label for="email"></label>
+                <input type="email" name="email" placeholder="Seu E-mail" required>
 
-<!--------------------- formulario - end --------------------->
+                <label for="telefone"></label>
+                <input type="text" id="telefone" placeholder="Seu Telefone" name="telefone" maxlength="15" required>
+
+                <label for="namecorban"></label>
+                <input type="text" name="nameempresa" placeholder="Nome da Empresa" required>
+
+                <label for="cnpj"></label>
+                <input type="text" id="cnpj" name="cnpj" maxlength="18" placeholder="CNPJ ou CPF" required>
+
+                <label for="quant"></label>
+                <input type="number" name="quant" id="quant" max="9999" placeholder="Quantidade de Colaboradores" required>
+
+                <label for="ramo"></label>
+                <input type="text" name="nomeramo" placeholder="Qual o ramo da sua Empresa?" required>
+
+                <button type="submit" value="enviar">Receber mais informações</button>
+            </fieldset>
+        </form>
+
+    </div>
+
+    <script>
+        function validarFormulario() {
+            const cnpj = document.getElementById('cnpj').value;
+            const telefone = document.getElementById('telefone').value;
+            const quant = document.getElementById('quant').value;
+
+            if (cnpj.length < 18) {
+                alert('CNPJ incompleto!');
+                return false;
+            }
+
+            if (telefone.length < 14) {
+                alert('Telefone incompleto!');
+                return false;
+            }
+
+            if (quant.length > 4 || parseInt(quant) > 9999) {
+                alert('Número de colaboradores deve ter no máximo 4 dígitos (até 9999).');
+                return false;
+            }
+
+            return true;
+        }
+
+        // limite 4 digitos qt. de colaboradores ------
+        document.getElementById('quant').addEventListener('input', function () {
+            if (this.value.length > 4) {
+                this.value = this.value.slice(0, 4);
+            }
+        });
+
+        // mascara para telefone ------
+
+        document.getElementById('telefone').addEventListener('input', function () {
+            let v = this.value.replace(/\D/g, '');
+            if (v.length > 10) {
+                v = v.replace(/^(\d{2})(\d{5})(\d{4}).*/, '($1) $2-$3');
+            } else if (v.length > 6) {
+                v = v.replace(/^(\d{2})(\d{4})(\d{0,4}).*/, '($1) $2-$3');
+            } else if (v.length > 2) {
+                v = v.replace(/^(\d{2})(\d{0,5})/, '($1) $2');
+            } else {
+                v = v.replace(/^(\d*)/, '($1');
+            }
+            this.value = v;
+        });
+
+        // mascara para cnpj ------
+
+        document.getElementById('cnpj').addEventListener('input', function () {
+            let v = this.value.replace(/\D/g, '');
+            v = v.replace(/^(\d{2})(\d)/, '$1.$2');
+            v = v.replace(/^(\d{2})\.(\d{3})(\d)/, '$1.$2.$3');
+            v = v.replace(/\.(\d{3})(\d)/, '.$1/$2');
+            v = v.replace(/(\d{4})(\d)/, '$1-$2');
+            this.value = v;
+        });
+    </script>
 
         </article>
-
+ 
     </section>
 
 <!-- ------- form - end ----- --> 
 
 
-<!-- ------- tablet and computer - start ----- -->    
+<!-- ------- funcionalidades - start ----- -->    
 
-<section class="section_three">
+    <section class="section_three">
+
+    <img class="background_2" src="./assets/images/backgrounds/fundo_escript_2.webp" alt="">
     
-        <!-- ------- frase final - start ----- -->  
+       
         
-        <section class="section_six">
-                
-            <h1><b>Organize e venda mais</b> com o melhor sistema do mercado!</h1>
-            
-        </section>
+    <div class="section_three_elements">
+
+        <div class="section_three_text"> 
+
+            <h1>Use dados para decisões inteligentes</h1>
+
+            <p>O Pesquisador é uma solução online poderosa e eficiente para acessar dados cadastrais essenciais como o nome, endereço, telefone (whatsapp), e-mail e sociedade empresarial, a partir da busca pelo CPF ou CNPJ dos seus clientes.</p>
+
+        </div>    
         
-        <!-- ------- frase final - end ----- -->   
+     
 
         <div class="elements_tablet">
 
-            <img class="tablet" src="assets/images/graphics/tablet-49.png" alt="">
+            <img class="tablet" src="assets/images/graphics/graphic-08.svg" alt="">
 
-            <img class="tablet_barra" src="assets/images/graphics/grafic_barra.png" alt="">
-            
-            <img class="tablet_pizza" src="assets/images/graphics/grafic_pizza.png" alt="">
+            <img class="busca" src="assets/images/icons/busca.svg" alt="">
 
-            <img class="tablet_pagas" src="assets/images/graphics/pps_pagas.png" alt="">
+            <p class="busca_p"><b>Busca</b> de diferentes parâmetros</p>
+                
+            <img class="enriquecimento" src="assets/images/icons/enriquecimento.svg" alt="">
 
-            <img class="tablet_cadastradas" src="assets/images/graphics/pps_cadastradas.png" alt="">
-            
-            <img class="tablet_naopagas" src="assets/images/graphics/pps_naopagas.png" alt="">
+            <p class="enriquecimento_p"><b>Enriquecimento</b> de dados em <b>lote</b></p>
 
-            <img class="tablet_canceladas" src="assets/images/graphics/pps_canceladas.png" alt="">
+            <img class="suporte" src="assets/images/icons/suporte.svg" alt="">
 
+            <p class="suporte_p"><b>Suporte</b> especializado</p>
 
+            <img class="controle" src="assets/images/icons/controle.svg" alt="">
 
+            <p class="controle_p"><b>Controle</b> de usuários e consultas</p>
+
+            <img class="calendario" src="assets/images/icons/whats-08.svg" alt="">
+
+            <p class="calendario_p"><b>Encontre</b> o Whatsapp do cliente</p>
+
+            <img class="lgpd" src="assets/images/icons/lgpd.svg" alt="">
+
+            <p class="lgpd_p">Adequeado a <b>LGPD</b></p>
+                
         </div>
-
-        <div class="elements_computer">
-
-            <img class="computer " src="assets/images/graphics/computer.png" alt="">
-
-            <img class="computer_barra" src="assets/images/graphics/grafic_barra.png" alt="">
-            
-            <img class="computer_pizza" src="assets/images/graphics/grafic_pizza.png" alt="">
-
-            <img class="computer_cadastradas" src="assets/images/graphics/pps_cadastradas.png" alt="">
-
-            <img class="computer_pagas" src="assets/images/graphics/pps_pagas.png" alt="">
-
-            <img class="computer_naopagas" src="assets/images/graphics/pps_naopagas.png" alt="">
-
-            <img class="computer_canceladas" src="assets/images/graphics/pps_canceladas.png" alt="">
-
-        </div>
-
+    </div>
     </section>
 
-<!-- ------- tablet and computer - end ----- -->         
+<!-- ------- funcionalidades - end ----- -->         
 
-<!-- ------- function - start ----- -->      
+<!-- ------- formas de consultas - start ----- -->      
 
     <section class="section_four">
 
-        <h1>Com o CRM Ecorban sua empresa pode ter tudo isso</h1> <h2>e muito mais!</h2>
+        <h1>Formas de consulta</h2>
+
+    <div class="section_four_text">   
+
+    </div>
 
         <article class="elements_function">
 
             <div class="fuction_1">
 
                 <div class="fuction_importar">
-                    <img src="assets/images/icons/importar_atualizar1.png" alt="">
-                    <p><b>Importar e atualizar</b> propostas em massa</p>
+                    <img src="assets/images/icons/individual_on.svg" alt="">
+                    <h3>Consulta manual</h3>
+                    <p>Consulta feita dentro do portal por usuário credenciado.</p>
                 </div>
 
                 <div class="fuction_campanhas">
-                    <img src="assets/images/icons/campanhas1.png" alt="">
-                    <p><b>Criar campanhas</b> para o call center</p>
+                    <img src="assets/images/icons/higienizacao.svg" alt="">
+                    <h3>Higienização em lote</h3>
+                    <p>Envie planilhas com CPF ou CNPJ para enriquecimento de dados.</p>
                 </div>
 
                 <div class="fuction_gerar">
-                    <img src="assets/images/icons/gerar_relat1.png" alt="">
-                    <p><b>Gerar</b> mais de 30 <b>relatórios</b></p>
+                    <img src="assets/images/icons/api.svg" alt="">
+                    <h3>Integração API</h3>
+                    <p>Utilize nossa API dentro do seu CRM.</p>
                 </div>
 
-            </div>
-
-            <div class="fuction_2">
-
-                <div class="fuction_acompanhar">
-                    <img src="assets/images/icons/acompanhar1.png" alt="">
-                    <p>Acompanhar a <b>situação das vendas</b></p>
-                </div>
-
-                <div class="fuction_anexar">
-                    <img src="assets/images/icons/anexar1.png" alt="">
-                    <p><b>Anexar documentos</b> de clientes</p>
-                </div>
-
-                <div class="fuction_rentabilidade">
-                    <img src="assets/images/icons/rentabilidade1.png" alt="">
-                    <p><b>Visualizar</b> a sua <b>rentabilidade</b></p>
-                </div>
-
-            </div>
-
-            <div class="fuction_3">
-
-                <div class="fuction_metas">
-                    <img src="assets/images/icons/metas1.png" alt="">
-                    <p><b>Criar metas</b> para sua equipe</p>
-                </div>
-
-                <div class="fuction_perfis">
-                    <img src="assets/images/icons/perfis1.png" alt="">
-                    <p><b>Configurar perfis</b> de usuários</p>
-                </div>
-
-                <div class="fuction_suport">
-                    <img src="assets/images/icons/suport1.png" alt="">
-                    <p>Ter um <b>suporte especializado</b></p>
-                </div>
-
-            </div>
+            </div>          
 
         </article>
 
@@ -308,122 +356,93 @@
 
     </section>
 
-<!-- ------- function - end ----- -->  
+<!-- ------- formas de consultas - end ----- -->  
 
-<!-- ------- depoiments - start ----- -->  
+<!--------- planos - start --------->    
 
-    <section class="section_five">
+<section class="planos animate-on-scroll">
+        <h2 class="planos_title">Planos</h2>
 
-        <h1><b>Corbans</b> que já transformaram sua gestão</h1>
+    <!-- plano 1000 consultas -->
+        <article class="media_queries">
+            <div class="container-plan animate-on-scroll ">
 
-        <article class="depoiments_all">
+                <div class="border_plan_quant">
+                    <h2 class="plan_quant color1"><b>1000</b> consultas</h2>
+                </div>
+                <p> <span class="plan_valor">R$ 180,00</span> / mês</p>
 
-            <div class='depoiment_1'>
-           
-                <video controls>
-                    <source src="assets/videos/vieira.mp4?v=2" type="video/mp4">
-                    <source src="assets/videos/vieira.mov" type="video/mov">
-                    <source src="assets/videos/vieira.webm" type="video/webm">
+                <ul class="plan_detalhes">
+                    <li>1 Usuário</li>
+                    <li><s>Sublogins</s></li>
+                    <li><s>Higienização em Lote</s></li>
+                </ul>
 
-                    <p>Seu navegador não aceita a visualização destes formatos de video</p>
-                </video>
-
-                <h3>Vieira Cred</h3>
-
-            </div>
-
-            <div class='depoiment_2'>
-   
-                <video controls>
-                    <source src="assets/videos/conseg.mp4?v=2" type="video/mp4">
-                    <source src="assets/videos/conseg.mov" type="video/mov">
-                    <source src="assets/videos/conseg.webm" type="video/webm">
-
-                    <p>Seu navegador não aceita a visualização destes formatos de video</p>
-                </video>
-
-                <h3>Conseg Cred</h3>
+            <a href="https://wa.me/5517996350875?text=Olá!%2C%20Quero%201000%20consultas." class="plan_quero">Contratar</a> 
 
             </div>
+    <!-- -------------------- -->
 
-            <div class='depoiment_3'>
+    <!-- plano 2000 consultas -->        
+        <div class="container-plan animate-on-scroll border_mobile">
 
-                <video controls>
-                    <source src="assets/videos/jf.mp4?v=2" type="video/mp4">
-                    <source src="assets/videos/jf.mov" type="video/mov">
-                    <source src="assets/videos/jf.webm" type="video/webm">
-
-                    <p>Seu navegador não aceita a visualização destes formatos de video</p>
-                </video>
-
-                <h3>JF Empréstimos</h3>
-
+            <div class="border_plan_quant">
+                <h2 class="plan_quant color2"><b>2000</b> consultas</h2>
             </div>
-           
-            <div class='depoiment_4'>
-   
-                <video controls>
-                    <source src="assets/videos/frutal.mp4?v=2" type="video/mp4">
-                    <source src="assets/videos/frutal.mov" type="video/mov">
-                    <source src="assets/videos/frutal.webm" type="video/webm">
+            <p> <span class="plan_valor">R$ 280,00</span> / mês</p>
 
-                    <p>Seu navegador não aceita a visualização destes formatos de video</p>
-                </video>
-                <h3>Frutal Cred</h3>
+            <ul class="plan_detalhes">
+                <li>Até 5 usuários</li>
+                <li>Sublogins</li>
+                <li><s>Higienização em Lote</s></li>
+            </ul>
 
+            <a href="https://wa.me/5517996350875?text=Olá!%2C%20Quero%202000%20consultas." class="plan_quero">Contratar</a> 
+
+        </div>
+    <!-- -------------------- -->
+
+    <!-- plano 5000 consultas -->    
+        <div class="container-plan1 animate-on-scroll maisvendido">
+            
+    <!-- secao - 5000 consultas -->        
+            <section class="mv">
+                <div class="maisvendido_container">
+                    <p>Mais vendido</p>
+                </div>
+            </section>    
+            <div class="border_plan_quant maisvendido">
+                <h2 class="plan_quant color3"><b>5000</b> consultas</h2>
             </div>
+            <p> <span class="plan_valor">R$ 500,00</span> / mês</p>
 
-            <div class='depoiment_5'>
-   
-                <video controls>
-                    <source src="assets/videos/lider.mp4?v=2" type="video/mp4">
-                    <source src="assets/videos/lider.mov" type="video/mov">
-                    <source src="assets/videos/lider.webm" type="video/webm">
+            <ul class="plan_detalhes">
+                <li>Até 10 usuários</li>
+                <li>Sublogins</li>
+                <li>Higienização em Lote</li>
+            </ul>
 
-                    <p>Seu navegador não aceita a visualização destes formatos de video</p>
-                </video>
-                <h3>Líder Soluções Financeiras</h3>
+            <a href="https://wa.me/5517996350875?text=Olá!%2C%20Quero%205000%20consultas." class="plan_quero color" >Contratar</a> 
 
-            </div>
-    
+        </div>
+    </article>
+    <!-- -------------------- -->
 
-        </article>
+</section>
 
-        <script>
-            // Seleciona todos os vídeos da página
-            const videos = document.querySelectorAll('video');
-          
-            videos.forEach((video) => {
-              video.addEventListener('play', () => {
-                // Quando um vídeo for reproduzido, pausa todos os outros
-                videos.forEach((v) => {
-                  if (v !== video) {
-                    v.pause();
-                  }
-                });
-              });
-            });
-          </script>
+<!--------- planos - end --------->
 
-    </section>
-
-</section>  
-
-<!-- ------- depoiments - end ----- --> 
-
-<!-- ------- frase final 2 - start ----- -->   
-
-<section class="gradient_linear2">
+<!-- ------- frase final - start ----- -->   
  
 <section class="section_eight">
 
         <div class="frase_final2">
-            <p>Não perca mais tempo!</p>
-            <p>Fale agora mesmo com o nosso time</p>
+            <p><b>Simplifique</b> sua rotina e leve seu <b>negócio</b> para <b>outro nível</b>.</p>
+            
         </div>
 
         <div class="button1">
-            <a href="#formulario"><button>Quero conhecer mais</button></a>
+            <a href="#formulario"><button>Quero saber mais</button></a>
         </div>
 
 </section>
@@ -442,19 +461,19 @@
                 
                 <div class="footer_insta">
 
-                    <a href="https://www.instagram.com/ecorban_/?hl=pt-br" target="_blank"><img src="assets/images/ui/insta_footer (1).png" alt=""><p>@ecorban_</p></a>
+                    <a href="https://www.instagram.com/pesquisador.info/?hl=pt-br" target="_blank"><img src="assets/images/ui/insta_footer (1).png" alt=""><p>@pesquisador.info</p></a>
 
                 </div>
                     
                 <div class="footer_whats">
 
-                    <a href="https://wa.me/5517997055756?text=Olá%2C%20gostaria%20de%20saber%20mais%20sobre%20a%20Ecorban." target="_blank"><img src="assets/images/ui/whats_footer.png" alt=""><p>(17) 99705-5756</p></a>
+                    <a href="https://wa.me/5517996350875?text=Olá%2C%20gostaria%20de%20saber%20mais%20sobre%20o%20Pesquisador." target="_blank"><img src="assets/images/ui/whats_footer.png" alt=""><p>+55 17 99635-0875 - Comercial</p></a>
 
                 </div>
                         
                 <div class="footer_email">
 
-                    <a href="mailto:comercial@ecorban.com.br" target="_blank"><img src="assets/images/ui/email_footer.png" alt=""><p>comercial@ecorban.com.br</p></a>
+                    <a href="mailto:suporte@pesquisador.info" target="_blank"><img src="assets/images/ui/email_footer.png" alt=""><p>suporte@pesquisador.info</p></a>
 
                 </div>
                             
@@ -466,20 +485,22 @@
                     
     </footer>
 
-</section>
- 
+<!-- ------- frase final - end ----- -->  
+
 <!-- ------- footer - end ----- -->    
 
 <!-- ------- whats fixed - start ----- -->
 
-        <div class="whats_mobile">
+        <div class="whats_fixed_pc">
 
-            <a href="https://wa.me/5517997055756?text=Olá%2C%20gostaria%20de%20saber%20mais%20sobre%20a%20Ecorban." target="_blank" title="Nosso Whatsapp" ><img src="assets/images/ui/whats_fixed.png" alt="whats-PC"></a>
+            <a href="https://wa.me/5517996350875?text=Olá%2C%20gostaria%20de%20saber%20mais%20sobre%20o%20Pesquisador." target="_blank" title="Nosso Whatsapp" ><img src="assets/images/ui/whats_fixed.png" alt="whats-PC"></a>
 
         </div>
 
 <!-- ------- whats fixed - end ----- -->
 
-    </body>
+        <script src="https://cdnjs.cloudflare.com/ajax/libs/lazysizes/5.3.2/lazysizes.min.js" async></script>
+
+</body>
 
 </html>
